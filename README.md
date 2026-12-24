@@ -2,24 +2,24 @@
 
 # PukeyVita
 
-Движок совместимости для одной игры, [PUKEY GODDESS SHOT TRICK](https://store.steampowered.com/app/4150720) (на титуле — Drunken Goddess Reflux, Unreal Engine 5), под PS Vita и Windows. Он читает файлы вашей купленной копии, исполняет её Blueprint, рисует интерфейс и бар, проигрывает видео и звук.
+A compatibility engine for one game, [PUKEY GODDESS SHOT TRICK](https://store.steampowered.com/app/4150720) (titled Drunken Goddess Reflux, Unreal Engine 5), for PS Vita and Windows. It reads the files of your purchased copy, runs its Blueprints, draws the interface and bar, and plays video and sound.
 
-*An engine that runs your own copy of PUKEY GODDESS SHOT TRICK (Steam, version 1.0.2) on PS Vita and Windows. No game files are included. The guide is in Russian; the commands below work as they are.*
+It runs your own copy of PUKEY GODDESS SHOT TRICK (Steam, version 1.0.2) on PS Vita and Windows. No game files are included.
 
-**Игры здесь нет.** В репозитории и в VPK нет ни ресурсов, ни кода игры. Нужна своя копия из Steam. Проект не связан с авторами игры.
+**No game is included.** Neither the repository nor the VPK contains the game's assets or code. You need your own Steam copy. This project is not affiliated with the game's authors.
 
-## Что нужно
+## Requirements
 
-- Игра из Steam, версия 1.0.2 (сборка 27430232). Другие версии не поддерживаются: файлы проверяются по хешам.
-- Компьютер с Windows 10 или 11, x64.
-- [Visual Studio](https://visualstudio.microsoft.com/ru/downloads/) с компонентом «Разработка классических приложений на C++». CMake и Ninja входят в него.
-- [Python](https://www.python.org/downloads/) 3.10 или новее.
-- [ffmpeg](https://www.gyan.dev/ffmpeg/builds/). Проще всего `winget install Gyan.FFmpeg`.
-- Для консоли: PS Vita, подготовленная для homebrew, около 1,5 ГБ на карте памяти и [VitaSDK](https://vitasdk.org/). Его кладут в `.sdk\vitasdk` или указывают в переменной `VITASDK`.
+- The game from Steam, version 1.0.2 (build 27430232). Other versions are not supported: files are checked against hashes.
+- A Windows 10 or 11 PC, x64.
+- [Visual Studio](https://visualstudio.microsoft.com/downloads/) with the "Desktop development with C++" workload. CMake and Ninja come with it.
+- [Python](https://www.python.org/downloads/) 3.10 or newer.
+- [ffmpeg](https://www.gyan.dev/ffmpeg/builds/). The easiest way is `winget install Gyan.FFmpeg`.
+- For the console: a PS Vita prepared for homebrew, about 1.5 GB on the memory card, and [VitaSDK](https://vitasdk.org/). Place it in `.sdk\vitasdk` or point to it with the `VITASDK` environment variable.
 
 ## Windows
 
-Из корня репозитория, в PowerShell:
+From the repository root, in PowerShell:
 
 ~~~powershell
 .\tools\build.cmd pc
@@ -27,110 +27,110 @@ powershell -ExecutionPolicy Bypass -File tools\prepare.ps1 -Target pc
 .\build\pc\PukeyVita.exe
 ~~~
 
-Первая команда собирает программу и прогоняет тесты. Вторая находит игру в библиотеках Steam и готовит описание типов и звуки. Каталог Steam при этом только читается.
+The first command builds the program and runs the tests. The second finds the game in your Steam libraries and prepares the type description and sounds. The Steam directory is read-only.
 
-Если игра не нашлась, укажите её папку: `-Game "D:\Steam\steamapps\common\PUKEY_GODDESS_SHOT_TRICK"`. Программе тогда нужен путь к Paks первым аргументом:
+If the game is not found, point to its folder: `-Game "D:\Steam\steamapps\common\PUKEY_GODDESS_SHOT_TRICK"`. The program then needs the path to Paks as its first argument:
 
 ~~~powershell
 .\build\pc\PukeyVita.exe "D:\Steam\steamapps\common\PUKEY_GODDESS_SHOT_TRICK\PUKEY_GODDESS_SHOT_TRICK\Content\Paks"
 ~~~
 
-| Клавиша | Действие |
+| Key | Action |
 |---|---|
-| Стрелки или WASD | выбор, в поиске — ходьба |
-| Мышь | выбор и нажатие, в поиске — взгляд |
-| Enter или пробел | принять |
-| Tab или Backspace | назад |
-| Esc | назад или меню паузы |
-| Q, E | вкладки; E в поиске — взаимодействие |
+| Arrow keys or WASD | select; walk in search |
+| Mouse | select and click; look in search |
+| Enter or Space | accept |
+| Tab or Backspace | back |
+| Esc | back or pause menu |
+| Q, E | tabs; E interacts in search |
 | V, H | View Status, View Hand |
-| F | пропуск |
-| F11 или Alt + Enter | весь экран |
+| F | skip |
+| F11 or Alt + Enter | fullscreen |
 
-Работает и геймпад с поддержкой XInput, кнопки как на Vita. Сохранение `save.bin` лежит рядом с программой.
+An XInput gamepad also works, with the same buttons as on Vita. The save `save.bin` is stored next to the program.
 
 ## PS Vita
 
-1. Соберите обе версии. Версия для ПК нужна для подготовки данных.
+1. Build both targets. The PC build is needed to prepare the data.
 
    ~~~powershell
    .\tools\build.cmd pc
    .\tools\build.cmd vita
    ~~~
 
-2. Подготовьте данные. Видео перекодируется под декодер консоли, поэтому это занимает несколько минут.
+2. Prepare the data. Video is transcoded for the console's decoder, so this takes several minutes.
 
    ~~~powershell
    powershell -ExecutionPolicy Bypass -File tools\prepare.ps1 -Target vita
    ~~~
 
-3. Установите `build\vita\PukeyVita.vpk` через VitaShell. ID приложения — PKVT00001.
-4. Скопируйте содержимое `build\vita_deploy\ux0` в `ux0:` на карте памяти. Должно получиться так:
+3. Install `build\vita\PukeyVita.vpk` via VitaShell. The title ID is PKVT00001.
+4. Copy the contents of `build\vita_deploy\ux0` to `ux0:` on the memory card. It should look like this:
 
    ~~~text
    ux0:data/PukeyVita/
-     Paks/        пять файлов игры
-     audio/       звуки
-     video/       ролики
-     cache/       готовые картинки, ускоряют загрузку
-     schema.txt   описание типов
+     Paks/        five game files
+     audio/       sounds
+     video/       movies
+     cache/       pre-rendered images that speed up loading
+     schema.txt   type description
    ~~~
 
-5. Запустите. Первая проверка файлов долгая, потом она пропускается.
+5. Launch. The first file check takes a while; after that it is skipped.
 
-При обновлении достаточно поставить новый VPK поверх старого: данные и сохранение останутся.
+When updating, simply install the new VPK over the old one: data and saves remain.
 
-| Кнопка | Действие |
+| Button | Action |
 |---|---|
-| Крестовина | выбор |
-| Крест, круг | принять, назад |
-| Левый и правый стик | ходьба и взгляд в поиске |
-| Квадрат, треугольник | View Status, View Hand |
-| L, R | вкладки |
-| START | меню паузы |
-| SELECT | пропуск |
-| Касание | нажатие; в поиске движение пальцем поворачивает взгляд |
-| L + R + SELECT | счётчик кадров |
-| START + SELECT | выход |
+| D-pad | select |
+| Cross, Circle | accept, back |
+| Left and right stick | walk and look in search |
+| Square, Triangle | View Status, View Hand |
+| L, R | tabs |
+| START | pause menu |
+| SELECT | skip |
+| Touch | press; dragging in search turns the view |
+| L + R + SELECT | frame counter |
+| START + SELECT | exit |
 
-Сохранение лежит в `ux0:data/PukeyVita/save.bin`, настройки рядом, в `settings.bin`.
+The save is stored in `ux0:data/PukeyVita/save.bin`, with settings next to it in `settings.bin`.
 
-## Если что-то не работает
+## Troubleshooting
 
-| Что видно | Что делать |
+| What you see | What to do |
 |---|---|
-| `prepare.ps1`: game is not found | Передать папку игры в `-Game` |
-| `prepare.ps1`: ffmpeg is not found | Поставить ffmpeg и открыть новое окно PowerShell |
-| «SCHEMA.TXT NOT FOUND» | Запустить `prepare.ps1`. На консоли проверить `ux0:data/PukeyVita/schema.txt` |
-| «WRONG GAME VERSION», «READ ERROR» | Обновить игру до 1.0.2 или проверить целостность файлов в Steam, затем скопировать Paks заново |
-| «GAME FILES NOT FOUND» | На ПК передать путь к Paks первым аргументом, на консоли проверить `ux0:data/PukeyVita/Paks` |
-| Нет звука | На ПК нужна папка `build\vita_audio`, на консоли — `audio` |
-| На консоли нет роликов | Проверить папку `video` |
-| Долгие загрузки на консоли | Проверить папку `cache` |
-| Зависание или вылет на консоли | Приложить к сообщению об ошибке журналы `*.log` из `ux0:data/PukeyVita` |
+| `prepare.ps1`: game is not found | Pass the game folder via `-Game` |
+| `prepare.ps1`: ffmpeg is not found | Install ffmpeg and open a new PowerShell window |
+| "SCHEMA.TXT NOT FOUND" | Run `prepare.ps1`. On the console, check `ux0:data/PukeyVita/schema.txt` |
+| "WRONG GAME VERSION", "READ ERROR" | Update the game to 1.0.2 or verify file integrity in Steam, then copy Paks again |
+| "GAME FILES NOT FOUND" | On PC, pass the Paks path as the first argument; on the console, check `ux0:data/PukeyVita/Paks` |
+| No sound | On PC, the `build\vita_audio` folder is needed; on the console, `audio` |
+| No videos on the console | Check the `video` folder |
+| Slow loading on the console | Check the `cache` folder |
+| Freeze or crash on the console | Attach `*.log` files from `ux0:data/PukeyVita` to your bug report |
 
-Файлы `cpu.txt`, `gxmsafe.txt` и `trace.txt` в папке данных включают диагностику и сильно замедляют игру. Для обычной игры их быть не должно.
+Files `cpu.txt`, `gxmsafe.txt` and `trace.txt` in the data folder enable diagnostics and slow the game down a lot. They should not be present for normal play.
 
-## Что готово
+## What works
 
-Партии, карты, души, поиск, сохранения, магазин, настройки, титры и режим испытаний. Автоматические прогоны на ПК доходят до финала, выигрыш партий в них включён ключом.
+Rounds, cards, souls, search, saves, shop, settings, credits and the trial mode. Automated runs on PC reach the finale; wins in those runs are enabled by a key.
 
-Известные отличия от оригинала:
+Known differences from the original:
 
-- нет достижений Steam и статистики;
-- свет в комнате подобран по снимкам, а не рассчитан движком UE;
-- часть мелких рисунков (жидкость и пузыри табло, глаза черепа) повторена на глаз: их цвет задан шейдерами движка UE.
+- no Steam achievements or stats;
+- room lighting is matched from screenshots rather than computed by UE's renderer;
+- some small graphics (the board's liquid and bubbles, the skull's eyes) are recreated by eye: their colour is set by UE shaders.
 
-Скорость на консоли — 55–60 кадров в секунду вне загрузок. Первый вход в бар занимал около 30 секунд; с тех пор загрузка ускорена, новых замеров на консоли пока нет.
+Console speed is 55–60 frames per second outside loading. The first entry into the bar took about 30 seconds; loading has been sped up since then, but there are no new measurements on the console yet.
 
-## Для разработчиков
+## For developers
 
-Устройство движка, тесты и инструменты описаны в [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), разбор форматов — в [docs/RESEARCH.md](docs/RESEARCH.md), решения с причинами — в [docs/DECISIONS.md](docs/DECISIONS.md).
+The engine design, tests and tools are described in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), format analysis in [docs/RESEARCH.md](docs/RESEARCH.md), and decisions with reasons in [docs/DECISIONS.md](docs/DECISIONS.md).
 
-Иконку, картинки LiveArea и баннер рисует `tools/art.py`. Ему нужны Microsoft Edge или Chrome и ffmpeg.
+The icon, LiveArea images and banner are drawn by `tools/art.py`. It needs Microsoft Edge or Chrome and ffmpeg.
 
-Не присылайте в репозиторий файлы игры, снимки с её артом, SDK Sony и компилятор шейдеров.
+Please do not submit game files, screenshots containing its art, Sony's SDK or the shader compiler to the repository.
 
-## Лицензия
+## License
 
-[GPL-3.0 или новее](LICENSE): этого требует распаковщик Kraken из gooz. Сторонний код перечислен в [THIRD_PARTY.md](THIRD_PARTY.md). Права на игру принадлежат её авторам.
+[GPL-3.0 or later](LICENSE): required by the Kraken unpacker from gooz. Third-party code is listed in [THIRD_PARTY.md](THIRD_PARTY.md). All rights to the game belong to its authors.
