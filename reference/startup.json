@@ -1,0 +1,27 @@
+{
+  "boot_classes": {
+    "compressed_records": 2,
+    "logical_bytes": 11681,
+    "records": 2
+  },
+  "entry_maps": {
+    "compressed_records": 2,
+    "logical_bytes": 14462,
+    "records": 2
+  },
+  "opening_maps": {
+    "compressed_records": 3,
+    "logical_bytes": 16191,
+    "records": 3
+  },
+  "title_components": {
+    "compressed_records": 4,
+    "logical_bytes": 11324,
+    "records": 4
+  },
+  "title_widgets": {
+    "compressed_records": 3,
+    "logical_bytes": 103720,
+    "records": 3
+  }
+}

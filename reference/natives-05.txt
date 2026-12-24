@@ -1,0 +1,277 @@
+# Нативная поверхность стартовой цепочки · R016
+
+Получено: build\pc\native_census.exe <Paks>. Жёсткое замыкание импортов от GameDefaultMap. Только пути /Script объектов и счётчики мест вызова. Мягкие ссылки (OpenLevelBySoftObjectPtr, soft object path) и код C++ модулей сюда не входят.
+
+# Native surface of /Game/Bacchus/Maps/Boot.Boot
+packages in container 4201, indexed by name 4133
+hard closure 130 packages, 19606868 bytes; not in this container 0
+functions 146, bytecode 40883 bytes, undecoded properties 0, walk failures 0, local calls 122
+
+## Called native functions by module (7)
+   45  /Script/Bacchus
+    1  /Script/ChobiScript
+   58  /Script/Engine
+    1  /Script/EnhancedInput
+    1  /Script/LowEntryExtendedStandardLibrary
+    4  /Script/MediaAssets
+   17  /Script/UMG
+
+## Called native functions (127)
+    1  /Script/Bacchus.BCS_AsyncAction_FirstLanguageSelect.ShowFirstLanguageSelectIfNeeded
+    1  /Script/Bacchus.BCS_AudioLibrary.PlaySE
+   11  /Script/Bacchus.BCS_AudioSubsystem.PlayManagedSE
+    1  /Script/Bacchus.BCS_AudioSubsystem.SetBGM
+    3  /Script/Bacchus.BCS_AudioSubsystem.StopAllBGM
+    1  /Script/Bacchus.BCS_AudioSubsystem.StopManagedSEOfOwner
+    1  /Script/Bacchus.BCS_BootFlowSubsystem.ShouldPlayBootFlow
+    1  /Script/Bacchus.BCS_BootNoticeWidget.BeginLogoMovie
+    1  /Script/Bacchus.BCS_BootNoticeWidget.GetLocalizedLogoMovie
+    1  /Script/Bacchus.BCS_DemoBuildLibrary.BranchByGameEdition
+    1  /Script/Bacchus.BCS_DemoBuildLibrary.IsDemoBuild
+    2  /Script/Bacchus.BCS_DialogueSubsystem.BroadcastFinishDialogueTextAnimation
+    1  /Script/Bacchus.BCS_DialogueSubsystem.IsWaitingForNext
+    1  /Script/Bacchus.BCS_DialogueSubsystem.NotifyDialogueTextRevealed
+    1  /Script/Bacchus.BCS_DifficultySelectDialog.GetSelectedDifficulty
+    1  /Script/Bacchus.BCS_GameUserSettings.AdvanceTextReveal
+    2  /Script/Bacchus.BCS_GameUserSettings.GetTextRevealIntervalSeconds
+    1  /Script/Bacchus.BCS_ImGuiEditorSubsystem.ToggleDebugMenu
+    1  /Script/Bacchus.BCS_MenuRootWidget.OpenChoiceDialog
+    4  /Script/Bacchus.BCS_MenuRootWidget.OpenConfirmDialog
+    1  /Script/Bacchus.BCS_MenuRootWidget.OpenCreditsDialog
+    2  /Script/Bacchus.BCS_MenuRootWidget.OpenDifficultySelect
+    7  /Script/Bacchus.BCS_MenuRootWidget.SetMenuInputLocked
+    2  /Script/Bacchus.BCS_PlayerProgressSubsystem.AsyncSaveData
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.DeleteSaveData
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.DoesChallengeSaveExist
+    3  /Script/Bacchus.BCS_PlayerProgressSubsystem.DoesSaveDataExist
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetChallengeContinueLabel
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetChallengeStartMapOptions
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetCoin
+    2  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetCumulativeXPTable
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetDifficulty
+    2  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetMaxPlayerLevel
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetPlayerLevel
+    2  /Script/Bacchus.BCS_PlayerProgressSubsystem.GetTotalXP
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.IsChallengeNew
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.IsChallengeUnlocked
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.MarkChallengeSeen
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.PrepareChallengeContinueFromTitle
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.PrepareNormalContinueFromTitle
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.StartChallengeFromTitle
+    1  /Script/Bacchus.BCS_PlayerProgressSubsystem.StartNewGameWithDifficulty
+    1  /Script/Bacchus.BCS_UserSettingsSubsystem.DeleteSavedLanguage
+    1  /Script/Bacchus.BCS_UserSettingsSubsystem.OpenSettingMenu
+    1  /Script/Bacchus.BCS_UserSettingsSubsystem.RunSettingMenuScript
+    4  /Script/ChobiScript.CBS_AsyncAction_RunScript.RunScriptAsync
+    1  /Script/Engine.CurveBase.GetTimeRange
+    1  /Script/Engine.GameplayStatics.GetPlayerController
+    1  /Script/Engine.GameplayStatics.IsGamePaused
+    4  /Script/Engine.GameplayStatics.OpenLevelBySoftObjectPtr
+    3  /Script/Engine.KismetArrayLibrary.Array_LastIndex
+    2  /Script/Engine.KismetArrayLibrary.Array_Length
+    1  /Script/Engine.KismetInternationalizationLibrary.GetCurrentCulture
+    1  /Script/Engine.KismetMathLibrary.Abs_Int
+    1  /Script/Engine.KismetMathLibrary.Add_DoubleDouble
+    4  /Script/Engine.KismetMathLibrary.Add_IntInt
+    3  /Script/Engine.KismetMathLibrary.BooleanAND
+    1  /Script/Engine.KismetMathLibrary.Clamp
+    1  /Script/Engine.KismetMathLibrary.Conv_BoolToInt
+    1  /Script/Engine.KismetMathLibrary.Conv_DoubleToVector
+    2  /Script/Engine.KismetMathLibrary.Conv_IntToDouble
+    1  /Script/Engine.KismetMathLibrary.Divide_DoubleDouble
+    1  /Script/Engine.KismetMathLibrary.Divide_IntInt
+    8  /Script/Engine.KismetMathLibrary.EqualEqual_IntInt
+    4  /Script/Engine.KismetMathLibrary.EqualEqual_NameName
+    1  /Script/Engine.KismetMathLibrary.GreaterEqual_DoubleDouble
+    2  /Script/Engine.KismetMathLibrary.Greater_IntInt
+    2  /Script/Engine.KismetMathLibrary.InRange_IntInt
+    1  /Script/Engine.KismetMathLibrary.LessEqual_IntInt
+    1  /Script/Engine.KismetMathLibrary.Max
+    5  /Script/Engine.KismetMathLibrary.Min
+    1  /Script/Engine.KismetMathLibrary.Multiply_VectorVector
+    2  /Script/Engine.KismetMathLibrary.NotEqual_ByteByte
+    2  /Script/Engine.KismetMathLibrary.NotEqual_IntInt
+   10  /Script/Engine.KismetMathLibrary.Subtract_IntInt
+    1  /Script/Engine.KismetNodeHelperLibrary.GetValidValue
+    1  /Script/Engine.KismetStringLibrary.IsEmpty
+    4  /Script/Engine.KismetStringLibrary.Left
+    3  /Script/Engine.KismetStringLibrary.Len
+    3  /Script/Engine.KismetStringLibrary.NotEqual_StriStri
+    5  /Script/Engine.KismetStringLibrary.Split
+    2  /Script/Engine.KismetSystemLibrary.Delay
+    1  /Script/Engine.KismetSystemLibrary.DelayUntilNextTick
+    1  /Script/Engine.KismetSystemLibrary.ExecuteConsoleCommand
+    1  /Script/Engine.KismetSystemLibrary.GetConsoleVariableBoolValue
+   21  /Script/Engine.KismetSystemLibrary.IsValid
+    7  /Script/Engine.KismetSystemLibrary.K2_ClearAndInvalidateTimerHandle
+    4  /Script/Engine.KismetSystemLibrary.K2_IsValidTimerHandle
+    4  /Script/Engine.KismetSystemLibrary.K2_SetTimerDelegate
+    4  /Script/Engine.KismetSystemLibrary.LaunchURL
+    1  /Script/Engine.KismetSystemLibrary.LoadAsset
+    1  /Script/Engine.KismetSystemLibrary.MakeLiteralText
+    1  /Script/Engine.KismetSystemLibrary.PrintString
+    1  /Script/Engine.KismetSystemLibrary.QuitGame
+    8  /Script/Engine.KismetTextLibrary.Conv_IntToText
+    5  /Script/Engine.KismetTextLibrary.Conv_StringToText
+    1  /Script/Engine.KismetTextLibrary.Conv_TextToString
+    1  /Script/Engine.KismetTextLibrary.Format
+    2  /Script/Engine.KismetTextLibrary.TextIsEmpty
+   50  /Script/Engine.SubsystemBlueprintLibrary.GetGameInstanceSubsystem
+    8  /Script/Engine.SubsystemBlueprintLibrary.GetWorldSubsystem
+    1  /Script/Engine.TimelineComponent.PlayFromStart
+    1  /Script/Engine.TimelineComponent.SetTimelineLength
+    1  /Script/Engine.TimelineComponent.SetVectorCurve
+    1  /Script/EnhancedInput.EnhancedInputLibrary.Conv_InputActionValueToBool
+    4  /Script/LowEntryExtendedStandardLibrary.LowEntryExtendedStandardLibrary.DevelopmentBuild
+    1  /Script/MediaAssets.MediaPlayer.Close
+    1  /Script/MediaAssets.MediaPlayer.IsPlaying
+    1  /Script/MediaAssets.MediaPlayer.OpenSource
+    3  /Script/MediaAssets.MediaPlayer.OpenSourceLatent
+    4  /Script/UMG.Button.SetStyle
+    1  /Script/UMG.ProgressBar.SetPercent
+    4  /Script/UMG.SizeBox.SetHeightOverride
+    4  /Script/UMG.SizeBox.SetWidthOverride
+    1  /Script/UMG.TextBlock.SetFont
+    2  /Script/UMG.UserWidget.AddToPlayerScreen
+    1  /Script/UMG.UserWidget.IsAnimationPlaying
+    7  /Script/UMG.UserWidget.PlayAnimation
+    4  /Script/UMG.UserWidget.StopAnimation
+    3  /Script/UMG.Widget.IsVisible
+    2  /Script/UMG.Widget.SetNavigationRuleExplicit
+    2  /Script/UMG.Widget.SetRenderOpacity
+   13  /Script/UMG.WidgetAnimationPlayCallbackProxy.NewPlayAnimationProxyObject
+    2  /Script/UMG.WidgetBlueprintLibrary.Create
+    1  /Script/UMG.WidgetBlueprintLibrary.GetAllWidgetsOfClass
+    1  /Script/UMG.WidgetBlueprintLibrary.SetInputMode_GameAndUIEx
+    1  /Script/UMG.WidgetBlueprintLibrary.SetInputMode_GameOnly
+
+## Virtual calls by name (native or script) (35)
+    5  Activate
+    6  Change TextBlock Font
+    1  Clear SaveData
+    1  End
+    1  Get Culture Font
+    1  GetOwningPlayer
+    1  Init
+    1  OnChangedCurrentDialogueText_Event
+    2  Out
+    1  Play Camera Offset Animation
+    1  Play FadeIn
+    4  Play FadeOut
+    2  Play LogoMovie
+    3  Play Movie OpenDoor
+    2  RefreshChallengeButton
+    2  RemoveFromParent
+    1  RequestStart
+    5  SetActiveWidgetIndex
+    1  SetActorTickEnabled
+    2  SetIgnoreLookInput
+    2  SetIgnoreMoveInput
+    2  SetIsEnabled
+   25  SetText
+   12  SetVisibility
+    1  SetXPTableDifficulty
+    1  Show Title
+    2  Start Boot Flow
+    1  Start New Game
+    1  Start Quit
+    1  StartChallengeContinue
+    1  StartChallengeNewGame
+    3  Sync Coin
+    1  Update Image
+    3  Update Next XP
+    6  Update Text
+
+## Native classes of exports (81)
+    2  /Script/Bacchus.BCS_ButtonGuideGlyph
+   12  /Script/Bacchus.BCS_ChobiCommand_Dialogue
+    1  /Script/Bacchus.BCS_ChobiCommand_FadeOut
+    2  /Script/Bacchus.BCS_ChobiCommand_PlaySE
+    2  /Script/Bacchus.BCS_ChobiCommand_SetBGMVolume
+    8  /Script/Bacchus.BCS_FitTextBlock
+    1  /Script/Bacchus.BCS_StaffRollDataAsset
+    1  /Script/Bacchus.BCS_WorldSettings
+    6  /Script/ChobiScript.CBS_Command_Comment
+    3  /Script/ChobiScript.CBS_Command_Random
+    2  /Script/ChobiScript.CBS_Command_Wait
+   10  /Script/ChobiScript.CBS_Command_Weight
+    4  /Script/ChobiScript.CBS_ScriptAsset
+  146  /Script/CoreUObject.Function
+    6  /Script/Engine.BlueprintGeneratedClass
+    1  /Script/Engine.BodySetup
+    1  /Script/Engine.ComponentDelegateBinding
+    1  /Script/Engine.CurveVector
+    2  /Script/Engine.DataTable
+    5  /Script/Engine.Font
+   17  /Script/Engine.FontFace
+    1  /Script/Engine.InputKeyDelegateBinding
+    1  /Script/Engine.Level
+    5  /Script/Engine.Material
+    2  /Script/Engine.MaterialFunction
+    3  /Script/Engine.MaterialInstanceConstant
+    1  /Script/Engine.Model
+    6  /Script/Engine.SCS_Node
+    7  /Script/Engine.SceneComponent
+    4  /Script/Engine.SimpleConstructionScript
+    4  /Script/Engine.SoundClass
+   13  /Script/Engine.SoundWave
+   32  /Script/Engine.Texture2D
+    1  /Script/Engine.TimelineTemplate
+    1  /Script/Engine.World
+    1  /Script/EnhancedInput.EnhancedInputActionDelegateBinding
+    1  /Script/EnhancedInput.InputAction
+    6  /Script/MediaAssets.FileMediaSource
+    4  /Script/MediaAssets.MediaPlayer
+    2  /Script/MediaAssets.MediaSoundComponent
+    4  /Script/MediaAssets.MediaTexture
+   15  /Script/MovieScene.MovieScene
+   94  /Script/MovieScene.MovieSceneBuiltInEasingFunction
+   15  /Script/MovieScene.MovieSceneCompiledData
+    1  /Script/MovieSceneTracks.MovieSceneByteSection
+    1  /Script/MovieSceneTracks.MovieSceneByteTrack
+   28  /Script/MovieSceneTracks.MovieSceneFloatSection
+   28  /Script/MovieSceneTracks.MovieSceneFloatTrack
+    1  /Script/NavigationSystem.NavigationSystemModuleConfig
+    1  /Script/Paper2D.PaperSprite
+    6  /Script/UINavigation.UINavButtonBase
+    1  /Script/UINavigation.UINavPCComponent
+    2  /Script/UMG.BackgroundBlur
+    2  /Script/UMG.Border
+    1  /Script/UMG.BorderSlot
+    4  /Script/UMG.Button
+    8  /Script/UMG.ButtonSlot
+    7  /Script/UMG.CanvasPanel
+   27  /Script/UMG.CanvasPanelSlot
+   10  /Script/UMG.HorizontalBox
+   26  /Script/UMG.HorizontalBoxSlot
+   29  /Script/UMG.Image
+   18  /Script/UMG.MovieScene2DTransformSection
+   18  /Script/UMG.MovieScene2DTransformTrack
+   25  /Script/UMG.Overlay
+   54  /Script/UMG.OverlaySlot
+    1  /Script/UMG.ProgressBar
+   16  /Script/UMG.SizeBox
+   16  /Script/UMG.SizeBoxSlot
+    1  /Script/UMG.Slider
+    5  /Script/UMG.Spacer
+   35  /Script/UMG.TextBlock
+    1  /Script/UMG.UniformGridPanel
+   17  /Script/UMG.VerticalBox
+   45  /Script/UMG.VerticalBoxSlot
+   15  /Script/UMG.WidgetAnimation
+   20  /Script/UMG.WidgetBlueprintGeneratedClass
+    8  /Script/UMG.WidgetNavigation
+    2  /Script/UMG.WidgetSwitcher
+    5  /Script/UMG.WidgetSwitcherSlot
+   20  /Script/UMG.WidgetTree
+
+## Native types referenced by casts and constants (8)
+   16  /Script/Bacchus.BCS_AudioSubsystem
+    7  /Script/Bacchus.BCS_DialogueSubsystem
+    1  /Script/Bacchus.BCS_ImGuiEditorSubsystem
+   31  /Script/Bacchus.BCS_PlayerProgressSubsystem
+    3  /Script/Bacchus.BCS_UserSettingsSubsystem
+    1  /Script/Bacchus.EBCS_Difficulty
+    5  /Script/Engine.Default__KismetArrayLibrary
+    5  /Script/UMG.Default__WidgetBlueprintLibrary
+

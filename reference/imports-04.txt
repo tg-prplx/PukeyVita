@@ -1,0 +1,18 @@
+phase 5 current 5 bytes 987178028 entries 5970 blocks 24934 compressed 23022 PAK 4633 probes 14 error 0
+Global 53036 imports 628 exports 455 functions 84 blueprint 3 widget 3
+Script imports 497 resolved origins 497 Bacchus 101 across 14 packages UMG 98 Engine 143
+Module refs Entry.umap: 3
+Module refs Boot.umap: 8
+Module refs BP_GameMode_Boot.uasset: 3
+Module refs BP_PlayerController_Boot.uasset: 6
+Module refs WB_Boot.uasset: 6
+Module refs WB_Title.uasset: 41
+Module refs WB_Title_Logo.uasset: 3
+Module refs CS_Title_Continue.uasset: 7
+Module refs CS_Title_NewGame.uasset: 3
+Module refs CS_Title_Settings.uasset: 3
+Module refs CS_Title_Exit.uasset: 9
+Module refs LV_Sandbox_Opening_Env.umap: 3
+Module refs LV_Sandbox_Opening_Light.umap: 3
+Module refs LV_Sandbox_Opening_Prop.umap: 3
+Verified records 5970 of 5970, error 0

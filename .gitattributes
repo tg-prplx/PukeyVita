@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.ico binary
+*.pvs binary
+# Working journals stay out of the public copy (tools/public.ps1)
+/AGENTS.md export-ignore
+/docs/LOG.md export-ignore
+/docs/REQUESTS.md export-ignore
+/docs/STATUS.md export-ignore
+/docs/VITA.md export-ignore

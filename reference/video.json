@@ -1,0 +1,25 @@
+{
+  "PUKEY_GODDESS_SHOT_TRICK-Windows.pak": {
+    "peak_sample_bytes": {
+      "soun": 1393,
+      "vide": 677954
+    },
+    "rejected": 0,
+    "sample_bytes": {
+      "soun": 14027580,
+      "vide": 468547153
+    },
+    "tracks": {
+      "soun": {
+        "mp4a": 84
+      },
+      "vide": {
+        "avc1 1320x600 24.00 fps": 1,
+        "avc1 1920x1080 24.00 fps": 8,
+        "avc1 1920x1080 30.00 fps": 10,
+        "avc1 2560x1440 24.00 fps": 66
+      }
+    },
+    "valid_moov": 85
+  }
+}

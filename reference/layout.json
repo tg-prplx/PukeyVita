@@ -1,0 +1,153 @@
+{
+  "PUKEY_GODDESS_SHOT_TRICK-Windows.pak": {
+    "declared_codecs": [
+      "Oodle"
+    ],
+    "directory_extensions": {
+      ".bin": 2,
+      ".brk": 12,
+      ".cfu": 1,
+      ".dict": 5,
+      ".icu": 4,
+      ".ini": 70,
+      ".locmeta": 4,
+      ".locres": 49,
+      ".mp4": 85,
+      ".nrm": 3,
+      ".png": 429,
+      ".res": 3438,
+      ".stinfo": 2,
+      ".svg": 345,
+      ".tps": 3,
+      ".ttf": 15,
+      ".ufont": 32,
+      ".uplugin": 132,
+      ".upluginmanifest": 1,
+      ".uproject": 1
+    },
+    "entries": 4633,
+    "file_bytes": 592477535,
+    "primary_index_bytes": 76402,
+    "version": 12
+  },
+  "PUKEY_GODDESS_SHOT_TRICK-Windows.utoc": {
+    "by_method_blocks": {
+      "Oodle": 23022,
+      "none": 1912
+    },
+    "chunk_bytes": {
+      "bulk": {
+        "count": 1162,
+        "p50": 68623,
+        "p95": 1392640,
+        "peak": 4594116,
+        "total": 378507436
+      },
+      "container_header": {
+        "count": 1,
+        "p50": 150640,
+        "p95": 150640,
+        "peak": 150640,
+        "total": 150640
+      },
+      "exports": {
+        "count": 4201,
+        "p50": 3237,
+        "p95": 1384122,
+        "peak": 13329725,
+        "total": 930958924
+      },
+      "shader_code": {
+        "count": 604,
+        "p50": 2370,
+        "p95": 61836,
+        "peak": 118312,
+        "total": 5408848
+      },
+      "shader_library": {
+        "count": 2,
+        "p50": 37528,
+        "p95": 107656,
+        "peak": 107656,
+        "total": 145184
+      }
+    },
+    "directory_bytes": {
+      ".uasset": {
+        "count": 4179,
+        "p50": 3208,
+        "p95": 1440514,
+        "peak": 13329725,
+        "total": 930560126
+      },
+      ".ubulk": {
+        "count": 1162,
+        "p50": 68623,
+        "p95": 1392640,
+        "peak": 4594116,
+        "total": 378507436
+      },
+      ".umap": {
+        "count": 22,
+        "p50": 8996,
+        "p95": 55380,
+        "peak": 66105,
+        "total": 398798
+      },
+      ".ushaderbytecode": {
+        "count": 2,
+        "p50": 37528,
+        "p95": 107656,
+        "peak": 107656,
+        "total": 145184
+      }
+    },
+    "file_bytes": 390364272,
+    "packed_block_bytes": {
+      "count": 24934,
+      "p50": 4284,
+      "p95": 63231,
+      "peak": 65536,
+      "total": 386259005
+    },
+    "padding_bytes": 4105267,
+    "raw_bytes": {
+      "Oodle": 1302489128,
+      "none": 12681904
+    },
+    "stored_bytes": {
+      "Oodle": 373577101,
+      "none": 12681904
+    }
+  },
+  "global.utoc": {
+    "by_method_blocks": {
+      "none": 54
+    },
+    "chunk_bytes": {
+      "script_objects": {
+        "count": 1,
+        "p50": 3485858,
+        "p95": 3485858,
+        "peak": 3485858,
+        "total": 3485858
+      }
+    },
+    "directory_bytes": {},
+    "file_bytes": 3485872,
+    "packed_block_bytes": {
+      "count": 54,
+      "p50": 65536,
+      "p95": 65536,
+      "peak": 65536,
+      "total": 3485858
+    },
+    "padding_bytes": 14,
+    "raw_bytes": {
+      "none": 3485858
+    },
+    "stored_bytes": {
+      "none": 3485858
+    }
+  }
+}

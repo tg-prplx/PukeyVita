@@ -1,0 +1,166 @@
+{
+  "bytes": 1172518216,
+  "count": 26,
+  "files": {
+    "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll": {
+      "bytes": 2232688,
+      "sha256": "441a7ccee2f854352366e783fcb79fe895d09ad4c577689319e1a664f296c4a3"
+    },
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv164/Win64/steam_api64.dll": {
+      "bytes": 327792,
+      "sha256": "711b03b7a971c5ddec556c503cbf43da29bfd0f4d89abca1b54953019d96b6cd"
+    },
+    "Engine/Config/StagedBuild_PUKEY_GODDESS_SHOT_TRICK.ini": {
+      "bytes": 3,
+      "sha256": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+    },
+    "Engine/Content/Slate/Cursor/invisible.cur": {
+      "bytes": 326,
+      "sha256": "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1"
+    },
+    "Engine/Extras/Redist/en-us/vc_redist.arm64.exe": {
+      "bytes": 11751688,
+      "sha256": "ebc1b8dc6731b2c7e791dd619aba19d5554b9e678364f3c2a35f125baafc0f54"
+    },
+    "Engine/Extras/Redist/en-us/vc_redist.x64.exe": {
+      "bytes": 18569648,
+      "sha256": "6ffdeeff6aae9f5dcd52217571b2c2a47de367af8aa3db953542bf25c4c29a0d"
+    },
+    "NOTICES.txt": {
+      "bytes": 111,
+      "sha256": "ba49ae5586f817b36a2772269f71f899cb1f54b5f2720fad951319edd5e140b8"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK.exe": {
+      "bytes": 736048,
+      "sha256": "dfbaba080d024d80800c4b28fb36b13369e474a72083ab16439cbe0223a7c41a"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe": {
+      "bytes": 151393064,
+      "observed_marker": "++UE5+Release-5.8",
+      "sha256": "9c657b7870bdf0cb08d55b69c1507cf6adcf12938b225bd1109d7616cc5aa082"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/tbb12.dll": {
+      "bytes": 342456,
+      "sha256": "c489b6bd4dd2be18d4f8778e3f86caa7672ec8a206c9a54228b3bb60e2923f76"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/tbbmalloc.dll": {
+      "bytes": 117176,
+      "sha256": "aca208101bba1e440e6fae6580eedd45508ec405c9674063baf7ca23d29316bd"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/game_actions_4150720.vdf": {
+      "axes": [
+        "Camera",
+        "Move",
+        "Search_Camera"
+      ],
+      "buttons": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "Interact",
+        "Back",
+        "Menu",
+        "TabLeft",
+        "TabRight",
+        "Search_Up",
+        "Search_Down",
+        "Search_Left",
+        "Search_Right",
+        "Search_Interact",
+        "Search_Back",
+        "Search_Menu",
+        "Search_TabLeft",
+        "Search_TabRight"
+      ],
+      "bytes": 2961,
+      "sets": [
+        "GameControls",
+        "SearchControls"
+      ],
+      "sha256": "008b6a2eb3fdcb00e7524b8034a604c5dd355b1ea40fbb19983433328a1e55b4"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/ps4_controller.vdf": {
+      "bytes": 7989,
+      "sha256": "5cf4468388333de4d2f38412456e804faac6e7d9b9a11ccc03b4cfaf6cf7af17"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/ps5_controller.vdf": {
+      "bytes": 7985,
+      "sha256": "e69dda08803e511d490b07d57373fd92d2f36caa6da8e171e86cb987446f6711"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/ps5_edge_controller.vdf": {
+      "bytes": 8000,
+      "sha256": "6575f7d33cb984a7e5fefa5afe090685220b4621380f7e31dbc9d4e163e6355b"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/steam_controller_2026.vdf": {
+      "bytes": 8580,
+      "sha256": "4cae2d80b8d6f1aff0ab6f452eccdefae2b3fb53094e4b6f208495b39eeb1202"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/steam_deck_controller.vdf": {
+      "bytes": 8555,
+      "sha256": "0dac56d379e543b2d9acd1bd781d0f9c8d0abbbef01b2ba68f7ef65fc3140055"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/switch2_pro_controller.vdf": {
+      "bytes": 8017,
+      "sha256": "a1e926d1ff6a9a1b1c1058895ea72c3d2f5000291bfb3b2b79ebec36a47713e3"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/switch_joycon_pair_controller.vdf": {
+      "bytes": 8006,
+      "sha256": "e698341749b116d2ab0421590963506229e014f12e49e3d557e4ef0be060217d"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/switch_pro_controller.vdf": {
+      "bytes": 8012,
+      "sha256": "829adce8dd4bd35f84afc307d970c2cea9521a92fe580f7d334d66f1db8c3e81"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Config/SteamInput/xbox_controller.vdf": {
+      "bytes": 7979,
+      "sha256": "300d3e2375c5bf2a514ce8e205debabe51ea940f0087ed919ea5442089c8e903"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/PUKEY_GODDESS_SHOT_TRICK-Windows.pak": {
+      "bytes": 592471391,
+      "sha256": "5ce71aed856d5d417ae661e52989a24842a5222c9a825f3c8b416287e12664bb"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/PUKEY_GODDESS_SHOT_TRICK-Windows.ucas": {
+      "bytes": 390163568,
+      "sha256": "03a5b87ed0fb7629b01eb1ec83505112cb2949485d56c89b75fd157a1b198d4b"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/PUKEY_GODDESS_SHOT_TRICK-Windows.utoc": {
+      "bytes": 849459,
+      "sha256": "6a4290fe24af158daa1630ae76bb4a34b855ae01df088b4e911c7aec40ba89e0",
+      "toc": {
+        "block_bytes": 65536,
+        "block_entry_bytes": 12,
+        "blocks": 24930,
+        "entries": 5970,
+        "flags": 9,
+        "header_bytes": 144,
+        "index_bytes": 263563,
+        "method_name_bytes": 32,
+        "methods": 1,
+        "partitions": 1,
+        "version": 8
+      }
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/global.ucas": {
+      "bytes": 3485872,
+      "sha256": "40c9c3bb050cf4eaf2c863e80603dae1b67347465b276fccf5de6bcacef17412"
+    },
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/global.utoc": {
+      "bytes": 842,
+      "sha256": "df13f8e852adcf1deefc024e1507c7e576e9f81c246750a4428d9696ff2d6ada",
+      "toc": {
+        "block_bytes": 65536,
+        "block_entry_bytes": 12,
+        "blocks": 54,
+        "entries": 1,
+        "flags": 0,
+        "header_bytes": 144,
+        "index_bytes": 0,
+        "method_name_bytes": 32,
+        "methods": 0,
+        "partitions": 1,
+        "version": 8
+      }
+    }
+  }
+}
